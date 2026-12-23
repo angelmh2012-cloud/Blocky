@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blocky</string>
+    <string name="descripcion_servicio">Detecta qué app está en pantalla para cerrar las que elegiste mientras el bloqueo está activo. No lee el contenido de la pantalla.</string>
+    <string name="instrucciones">Con esta pantalla abierta, acerca tu etiqueta NFC para activar o quitar el bloqueo.</string>
+    <string name="registrar">Registrar etiqueta NFC</string>
+    <string name="elegir">Elegir apps a bloquear</string>
+    <string name="permiso_accesibilidad">1. Permitir bloquear apps (Accesibilidad)</string>
+    <string name="permiso_notificaciones">2. Permitir bloquear notificaciones</string>
+    <string name="ajustes_nfc">Ajustes de NFC</string>
+    <string name="bloqueada">Esta app está bloqueada</string>
+    <string name="bloqueada_detalle">Para desbloquear, abre Blocky y acerca tu etiqueta.</string>
+    <string name="ir_inicio">Ir al inicio</string>
+</resources>
